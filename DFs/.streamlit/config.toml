@@ -1,0 +1,17 @@
+[server]
+maxUploadSize = 1000      # MB - allow long video uploads
+runOnSave = false         # do not re-run the (heavy) app every time a file is saved
+enableStaticServing = true  # serves ./static (the sound folder) at /app/static
+
+[browser]
+gatherUsageStats = false
+
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "dark"
+primaryColor = "#ffc247"
+backgroundColor = "#07010a"
+secondaryBackgroundColor = "#16040b"
+textColor = "#f6e7c1"

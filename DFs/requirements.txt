@@ -1,0 +1,17 @@
+# Install with:  python setup_env.py      (recommended)
+# or manually:   pip install -r requirements.txt && pip install --no-deps facenet-pytorch==2.6.0
+#
+# NOTE: facenet-pytorch is NOT listed here on purpose. Its metadata pins old torch versions
+# (<2.3) and makes pip's resolver fail; it works fine with newer torch when installed --no-deps.
+torch>=2.3.0
+torchvision>=0.18.0
+timm>=0.9.12
+numpy>=1.26,<2.0
+opencv-python>=4.9.0.80
+Pillow>=10.2.0
+tqdm>=4.66
+matplotlib>=3.8
+scikit-learn>=1.4
+scipy>=1.11
+streamlit>=1.40,<2.0
+transformers>=4.40        # optional CLIP "human-only" gate

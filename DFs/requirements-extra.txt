@@ -1,0 +1,2 @@
+# Optional: decodes the invisible watermark Stable-Diffusion-style generators embed by default.
+invisible-watermark>=0.2.0
